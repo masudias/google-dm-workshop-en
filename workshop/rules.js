@@ -18,5 +18,10 @@ export function plan( answer, allFloors, threshold ) {
 		return;
 	}
 
+	// The floor is closed. The elevator stays.
+	if ( pickedFloor.closed ) {
+		return;
+	}
+
 	return pickedFloor;
 }
