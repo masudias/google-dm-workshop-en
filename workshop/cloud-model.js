@@ -38,4 +38,17 @@ export async function decide( phrase, allFloors ) {
 			},
 		},
 	} );
+
+	// Gemini gives one answer for each question, under the question's name. It calls the option it picked `choice`.
+	const { choice, confidence, probabilities } = decision.answers.destination;
+
+	// The same four fields Chrome's model returns, plus the tokens.
+	return {
+		id: 'destination',
+		label: choice,
+		confidence,
+		probabilities,
+		// Google charges for the input tokens of each call. The Console turns them into the price of this call.
+		tokens: decision.usage.total_input_tokens,
+	};
 }
