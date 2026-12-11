@@ -13,6 +13,10 @@ export function plan( answer, allFloors, threshold ) {
 	const pickedFloor = allFloors.find( ( floor ) => floor.id === answer.label );
 
 	// You write the rules here in the workshop. Until then the elevator goes to any floor the model picks.
+	// The model is not sure enough. The elevator stays.
+	if ( answer.confidence < threshold ) {
+		return;
+	}
 
 	return pickedFloor;
 }
