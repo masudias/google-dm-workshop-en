@@ -10,7 +10,6 @@ import { GoogleGenAI } from '@google/genai';
  * @returns The answer: { id, label, confidence, probabilities, tokens }.
  */
 export async function decide( phrase, allFloors ) {
-	// You write this function in the workshop.
 	// The client is the object that calls Google with your key. Nothing is sent yet.
 	const gemini = new GoogleGenAI( {
 		apiKey: process.env.GEMINI_API_KEY,
