@@ -10,6 +10,36 @@
 			"closed": false
 		},
 		{
+			"name": "Dentist",
+			"description": "Dental office. I have an appointment with the dentist, I have a toothache, I came for a teeth cleaning.",
+			"closed": false
+		},
+		{
+			"name": "Accounting firm",
+			"description": "Accountants. I came to see my accountant, I have to pay taxes, I have the invoices of my business.",
+			"closed": false
+		},
+		{
+			"name": "Gym",
+			"description": "Machines, weights and classes. I came to train, to work out, I have a yoga class.",
+			"closed": false
+		},
+		{
+			"name": "Language school",
+			"description": "Spanish, Portuguese and French classes. I have a Spanish class, I want to learn another language.",
+			"closed": false
+		},
+		{
+			"name": "Vet",
+			"description": "Checkups and vaccines for dogs and cats. My cat is sick, my dog needs a vaccine.",
+			"closed": false
+		},
+		{
+			"name": "Design agency",
+			"description": "Logo and website design. I have a meeting with the designers, I came for the logo of my brand.",
+			"closed": true
+		},
+		{
 			"name": "Terrace",
 			"description": "Outdoors, at the very top. I want some fresh air, to see the city, to go up to the top floor.",
 			"closed": false
