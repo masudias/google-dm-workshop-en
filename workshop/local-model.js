@@ -10,7 +10,7 @@
  */
 export async function decide( phrase, allFloors ) {
 	// You write this function in the workshop.
-		// create() prepares a model for one question. The question has one option for every floor.
+	// create() prepares a model for one question. The question has one option for every floor.
 	const model = await DecisionModel.create( {
 		// The phrases come in English.
 		expectedInputs: [ { type: 'text', languages: [ 'en' ] } ],
@@ -30,6 +30,18 @@ export async function decide( phrase, allFloors ) {
 			},
 		],
 	} );
+
+	// decide() asks the question about this phrase. Chrome gives one answer for each question, under the question's id.
+	const answers = await model.decide( phrase );
+	const { id, label, confidence, probabilities } = answers.destination;
+
+	// The page and the rules use these four fields.
+	return {
+		id,
+		label,
+		confidence,
+		probabilities,
+	};
 }
 
 
